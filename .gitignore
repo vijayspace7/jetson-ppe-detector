@@ -1,0 +1,44 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# ── Dataset ───────────────────────────────────────────────────────────────────
+# Dataset is downloaded via Roboflow at runtime — do not commit images/labels.
+dataset/
+
+# ── Model weights ─────────────────────────────────────────────────────────────
+# .pt and .onnx are hosted as GitHub Release assets or on Hugging Face Hub.
+*.pt
+*.onnx
+
+# ── TensorRT engines ──────────────────────────────────────────────────────────
+# Engines are hardware-specific (compiled for a particular GPU architecture).
+# Rebuild on the target device using export instructions in README.
+*.engine
+*.trt
+
+# ── Training runs ─────────────────────────────────────────────────────────────
+runs/
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+result.jpg

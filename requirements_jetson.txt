@@ -1,0 +1,20 @@
+# Jetson Orin NX deployment environment (JetPack 6, TensorRT 10.x)
+#
+# IMPORTANT — TensorRT and CUDA are installed system-wide by JetPack.
+# Create your venv with --system-site-packages so those are visible:
+#
+#   python3 -m venv ~/jetson-ppe --system-site-packages
+#   source ~/jetson-ppe/bin/activate
+#   pip install -r requirements_jetson.txt
+#
+# PyTorch must be installed from the NVIDIA L4T wheel — NOT from PyPI.
+# See README.md -> Jetson Setup for the exact wget + pip command.
+
+# NumPy must be < 2.0 — pycuda is compiled against NumPy 1.x ABI
+numpy<2
+
+# pycuda: Python bindings for CUDA memory management and async execution
+pycuda
+
+# OpenCV (headless = no GUI dependencies, suitable for embedded deployment)
+opencv-python-headless

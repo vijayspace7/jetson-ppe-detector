@@ -1,0 +1,17 @@
+# Laptop / training environment (Windows or Linux, NVIDIA GPU)
+# Install with: pip install -r requirements.txt
+#
+# Tested on: Python 3.11, RTX 4060 Laptop GPU, CUDA 12.4
+
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+
+ultralytics>=8.4.0
+
+# ONNX export
+onnx>=1.21.0
+onnxslim>=0.1.0
+
+# Dataset download
+roboflow>=1.1.0
